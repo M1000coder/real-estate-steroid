@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Price per m\u00b2",
+    "kind": "ratio",
+    "unit": "\u20ac/m\u00b2"
+  },
+  {
+    "name": "Gross rental yield",
+    "kind": "yield",
+    "unit": "%"
+  },
+  {
+    "name": "Net rental yield",
+    "kind": "yield",
+    "unit": "%"
+  },
+  {
+    "name": "Monthly mortgage",
+    "kind": "payment",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Loan total interest",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Deposit needed",
+    "kind": "percentOf",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Rent affordability",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Agency fee",
+    "kind": "percentOf",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Notary estimate",
+    "kind": "percentOf",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Renovation quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Break-even rent",
+    "kind": "add",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Cash flow monthly",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Vacancy loss",
+    "kind": "percentOf",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Property appreciation",
+    "kind": "markup",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "ROI on cash invested",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Surface area",
+    "kind": "area",
+    "unit": "m\u00b2"
+  },
+  {
+    "name": "Room volume",
+    "kind": "volume",
+    "unit": "m\u00b3"
+  },
+  {
+    "name": "Energy cost per m\u00b2",
+    "kind": "ratio",
+    "unit": "\u20ac/m\u00b2"
+  },
+  {
+    "name": "Offer discount",
+    "kind": "discount",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Price change percent",
+    "kind": "percentChange",
+    "unit": "%"
+  }
+]
